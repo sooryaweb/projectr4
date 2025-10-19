@@ -1,0 +1,29 @@
+.sec2{
+    background-image: url(cake.jpg);
+    height: 1000px;
+    background-size: cover;
+}
+.sec1{
+    color: rgb(246, 246, 242);
+    background-color: black;
+}
+.box{
+    height: 200px;
+    width: 200px;
+    margin: auto;
+    border-radius: 50%;
+    border: 4px solid white ;
+    margin: 70px 0px 0px 0px;
+}
+.sec3{
+    height: 300px;
+    background-size: cover;
+    color: bisque;
+    background-color: black;
+    text-align: center;
+}
+.sec4{
+    background-image: url(b2cake.jpg);
+     height: 800px;
+    background-size: cover;
+}
